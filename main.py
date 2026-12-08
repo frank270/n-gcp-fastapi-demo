@@ -22,4 +22,4 @@ def test():
 
 @app.get("/version")
 def test():
-    return {"message": "v2"}
+    return {"message": "v3"}
